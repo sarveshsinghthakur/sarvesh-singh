@@ -1,0 +1,23 @@
+{
+  "name": "sarvesh-singh",
+  "version": "1.0.0",
+  "description": "GitHub contribution graph artwork generator that renders \"SARVESH SINGH\" on the profile graph.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "push": "node index.js --push"
+  },
+  "keywords": [
+    "github",
+    "contribution-graph",
+    "artwork",
+    "profile"
+  ],
+  "author": "Sarvesh Singh <sarvesh2589477@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "jsonfile": "^6.1.0",
+    "moment": "^2.30.1",
+    "simple-git": "^3.27.0"
+  }
+}
